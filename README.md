@@ -136,6 +136,22 @@ month     commits   AI commits      lines     AI lines  agents
 - **Team-based approvers** (`@org/team`) aren't supported; list individual logins.
 - **GitLab and Bitbucket review ingestion** is not implemented.
 
+## Verifying a release
+
+```bash
+cosign verify-blob --bundle checksums.txt.sigstore.json \
+  --certificate-identity "https://github.com/Breaktroughf1/lineward/.github/workflows/release.yml@refs/tags/vX.Y.Z" \
+  --certificate-oidc-issuer https://token.actions.githubusercontent.com checksums.txt
+```
+
+```bash
+sha256sum --ignore-missing -c checksums.txt
+```
+
+```bash
+gh attestation verify lineward_X.Y.Z_linux_amd64.tar.gz --repo Breaktroughf1/lineward
+```
+
 ## License
 
 Apache-2.0
