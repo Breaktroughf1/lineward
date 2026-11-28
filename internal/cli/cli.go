@@ -187,6 +187,12 @@ func cmdRecord(args []string, env Env) int {
 		if err != nil {
 			return fail(err)
 		}
+		if r, err := filepath.EvalSymlinks(root); err == nil {
+			root = r
+		}
+		if a, err := filepath.EvalSymlinks(abs); err == nil {
+			abs = a
+		}
 		rel, err := filepath.Rel(root, abs)
 		if err != nil || strings.HasPrefix(rel, "..") {
 			return fail(errors.New("file is outside the repository"))

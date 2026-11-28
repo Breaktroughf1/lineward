@@ -210,3 +210,18 @@ func TestStats(t *testing.T) {
 		t.Errorf("stats:\n%s", c.out)
 	}
 }
+
+// On macOS the temp dir is reached through a symlink (/var -> /private/var),
+// so git's toplevel and the working path differ.
+func TestRecordThroughSymlinkedPath(t *testing.T) {
+	r := testrepo.New(t)
+	link := filepath.Join(t.TempDir(), "link")
+	if err := os.Symlink(r.Dir, link); err != nil {
+		t.Skip("symlinks unavailable:", err)
+	}
+	r.Write("gen/api.go", "package gen\n\nfunc Ping() string { return \"pong\" }\n")
+	c := run(link, "", "record", "--agent", "cursor", "--file", "gen/api.go")
+	if c.code != 0 || !strings.Contains(c.out, "recorded 2 lines of gen/api.go") {
+		t.Fatalf("record via symlinked path: %+v", c)
+	}
+}
