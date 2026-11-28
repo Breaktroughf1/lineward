@@ -69,7 +69,7 @@ runs:
 
     - name: Upload attestation
       if: ${{ always() && inputs.attest == 'true' && hashFiles('lineward.intoto.json') != '' }}
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v7
       with:
         name: lineward-attestation
         path: lineward.intoto.json
