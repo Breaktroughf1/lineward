@@ -1,0 +1,17 @@
+# .github/workflows/lineward.yml
+name: lineward
+on:
+  pull_request:
+  pull_request_review:        # re-evaluate when someone approves
+    types: [submitted, dismissed]
+permissions:
+  contents: read
+  pull-requests: read
+jobs:
+  ai-review-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0       # blame and merge-base need history
+      - uses: BreaktroughF1/lineward@v1   # pin to a commit SHA in production
