@@ -1,5 +1,9 @@
 # Lineward
 
+[![ci](https://github.com/Breaktroughf1/lineward/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Breaktroughf1/lineward/actions/workflows/ci.yml)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/Breaktroughf1/lineward/badge)](https://scorecard.dev/viewer/?uri=github.com/Breaktroughf1/lineward)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+
 **Who wrote it, who checked it, signed.** Lineward finds the AI-assisted lines in a pull request and enforces path-scoped human review on them, for example "AI-assisted changes under `auth/` or `*.tf` need two human approvals". It then emits an in-toto attestation you can sign and keep as evidence.
 
 ```text

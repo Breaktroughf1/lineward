@@ -29,7 +29,7 @@ func New(t testing.TB) *Repo {
 // Git runs git and returns trimmed output.
 func (r *Repo) Git(args ...string) string {
 	r.T.Helper()
-	cmd := exec.Command("git", args...)
+	cmd := exec.Command("git", args...) //nolint:gosec // test helper; args come from the test itself
 	cmd.Dir = r.Dir
 	cmd.Env = append(os.Environ(), "GIT_CONFIG_GLOBAL=/dev/null", "GIT_CONFIG_SYSTEM=/dev/null",
 		"GIT_AUTHOR_DATE=2026-11-20T10:00:00Z", "GIT_COMMITTER_DATE=2026-11-20T10:00:00Z")
@@ -47,7 +47,7 @@ func (r *Repo) Write(path, content string) {
 	if err := os.MkdirAll(filepath.Dir(p), 0o750); err != nil {
 		r.T.Fatal(err)
 	}
-	if err := os.WriteFile(p, []byte(content), 0o644); err != nil {
+	if err := os.WriteFile(p, []byte(content), 0o644); err != nil { //nolint:gosec // test helper writing inside its own temp repo
 		r.T.Fatal(err)
 	}
 }
