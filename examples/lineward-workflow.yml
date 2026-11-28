@@ -11,7 +11,7 @@ jobs:
   ai-review-gate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0       # blame and merge-base need history
-      - uses: Breaktroughf1/lineward@v1   # pin to a commit SHA in production
+      - uses: Breaktroughf1/lineward@v0.1.0   # pin to the release commit SHA in production

@@ -250,6 +250,7 @@ func cmdCheck(args []string, env Env) error {
 	prAuthor := fs.String("pr-author", "", "pull request author login (their approval never counts)")
 	format := fs.String("format", "text", "text, json or markdown")
 	output := fs.String("output", "", "write the report to a file")
+	fs.StringVar(output, "o", "", "shorthand for --output")
 	attest := fs.String("attest", "", "write an in-toto Statement to this path")
 	repoName := fs.String("repo", "", "subject name for the attestation, e.g. github.com/org/repo")
 	policyFromHead := fs.Bool("policy-from-head", false, "use the policy from the head revision (unsafe for untrusted PRs: they could weaken it)")
