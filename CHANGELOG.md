@@ -1,6 +1,8 @@
 # Changelog
 
-## [Unreleased]
+## v0.1.0 — 2026-11-28
+
+First release.
 
 ### Added
 - `lineward check`: line-level AI attribution of a PR, using git blame over the added lines.
@@ -12,3 +14,8 @@
 - Text, JSON and Markdown reports, plus an in-toto v1 Statement with the head commit as subject.
 - `lineward stats`: monthly AI-assisted share of commits and lines.
 - Composite GitHub Action with job summary and attestation artifact.
+
+### Security
+- Built with Go 1.27.4; Go 1.24 has standard-library vulnerabilities. CI runs govulncheck, CodeQL and OpenSSF Scorecard.
+- Every GitHub Action is pinned to a commit SHA.
+- Releases are signed as a Sigstore bundle (`checksums.txt.sigstore.json`) and carry SLSA provenance and SBOMs.
