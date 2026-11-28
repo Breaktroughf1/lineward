@@ -1,0 +1,44 @@
+{
+  "name": "lineward",
+  "version": "0.0.0",
+  "description": "Find the AI-assisted lines in a pull request, enforce path-scoped human review, and emit in-toto evidence (installs the signed lineward binary)",
+  "keywords": [
+    "ai",
+    "ai-code",
+    "code-review",
+    "provenance",
+    "in-toto",
+    "git",
+    "github-actions",
+    "governance"
+  ],
+  "homepage": "https://github.com/Breaktroughf1/lineward",
+  "bugs": "https://github.com/Breaktroughf1/lineward/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Breaktroughf1/lineward.git"
+  },
+  "license": "Apache-2.0",
+  "author": "Breaktrough (https://breaktroughf1.com)",
+  "bin": {
+    "lineward": "bin/lineward.js"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "os": [
+    "darwin",
+    "linux",
+    "win32"
+  ],
+  "cpu": [
+    "x64",
+    "arm64"
+  ]
+}

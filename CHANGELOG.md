@@ -15,6 +15,9 @@ First release.
 - `lineward stats`: monthly AI-assisted share of commits and lines.
 - Composite GitHub Action with job summary and attestation artifact.
 
+### Distribution
+- Distribution: Homebrew (`breaktroughf1/tap/lineward`), npm (`lineward`), PyPI (`lineward`) and a signed container image (`ghcr.io/breaktroughf1/lineward`). The npm and PyPI packages download the release archive and check it against SHA-256 values pinned from the Sigstore-verified `checksums.txt`.
+
 ### Security
 - Built with Go 1.27.4; Go 1.24 has standard-library vulnerabilities. CI runs govulncheck, CodeQL and OpenSSF Scorecard.
 - Every GitHub Action is pinned to a commit SHA.

@@ -40,9 +40,16 @@ Everything is labelled **AI-assisted**: this is process evidence of *disclosed* 
 
 ## Install
 
-```bash
-go install github.com/Breaktroughf1/lineward/cmd/lineward@latest
-```
+| Channel | Command |
+|---|---|
+| Homebrew | `brew install breaktroughf1/tap/lineward` |
+| npm | `npx lineward check --base origin/main` |
+| PyPI | `uvx lineward check --base origin/main` or `pipx install lineward` |
+| Go | `go install github.com/Breaktroughf1/lineward/cmd/lineward@latest` |
+| Container | `docker run --rm -v "$PWD:/src:ro" ghcr.io/breaktroughf1/lineward version` |
+| Binaries | [GitHub releases](https://github.com/Breaktroughf1/lineward/releases) |
+
+The npm and PyPI packages contain no binary: on first run they download the release archive for your platform and refuse it unless its SHA-256 matches the value pinned from the release's Sigstore-verified `checksums.txt`.
 
 ```bash
 lineward init     # writes lineward.json and prints the Claude Code hook config
