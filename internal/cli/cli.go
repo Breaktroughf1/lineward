@@ -14,12 +14,12 @@ import (
 	"strings"
 	"time"
 
-	"github.com/BreaktroughF1/lineward/internal/agents"
-	"github.com/BreaktroughF1/lineward/internal/approvals"
-	"github.com/BreaktroughF1/lineward/internal/attrib"
-	"github.com/BreaktroughF1/lineward/internal/git"
-	"github.com/BreaktroughF1/lineward/internal/policy"
-	"github.com/BreaktroughF1/lineward/internal/report"
+	"github.com/Breaktroughf1/lineward/internal/agents"
+	"github.com/Breaktroughf1/lineward/internal/approvals"
+	"github.com/Breaktroughf1/lineward/internal/attrib"
+	"github.com/Breaktroughf1/lineward/internal/git"
+	"github.com/Breaktroughf1/lineward/internal/policy"
+	"github.com/Breaktroughf1/lineward/internal/report"
 )
 
 // Exit codes.

@@ -3,7 +3,7 @@ package agents
 import (
 	"testing"
 
-	"github.com/BreaktroughF1/lineward/internal/git"
+	"github.com/Breaktroughf1/lineward/internal/git"
 )
 
 func TestDetect(t *testing.T) {

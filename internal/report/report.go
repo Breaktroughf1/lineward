@@ -9,13 +9,13 @@ import (
 	"strings"
 	"time"
 
-	"github.com/BreaktroughF1/lineward/internal/approvals"
-	"github.com/BreaktroughF1/lineward/internal/attrib"
-	"github.com/BreaktroughF1/lineward/internal/policy"
+	"github.com/Breaktroughf1/lineward/internal/approvals"
+	"github.com/Breaktroughf1/lineward/internal/attrib"
+	"github.com/Breaktroughf1/lineward/internal/policy"
 )
 
 // PredicateType identifies Lineward's attestation predicate.
-const PredicateType = "https://github.com/BreaktroughF1/lineward/ai-provenance/v1"
+const PredicateType = "https://github.com/Breaktroughf1/lineward/ai-provenance/v1"
 
 // Limitations is embedded in every attestation.
 const Limitations = "Attribution is self-reported (commit trailers, agent bot identities, Lineward line records). " +

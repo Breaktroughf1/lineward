@@ -1,4 +1,4 @@
-module github.com/BreaktroughF1/lineward
+module github.com/Breaktroughf1/lineward
 
 go 1.27.0
 

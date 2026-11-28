@@ -41,7 +41,7 @@ Everything is labelled **AI-assisted**: this is process evidence of *disclosed* 
 ## Install
 
 ```bash
-go install github.com/BreaktroughF1/lineward/cmd/lineward@latest
+go install github.com/Breaktroughf1/lineward/cmd/lineward@latest
 ```
 
 ```bash
@@ -96,14 +96,14 @@ Make the check required in branch protection.
 
 `--attest file` writes an [in-toto v1 Statement](https://github.com/in-toto/attestation/blob/main/spec/v1/statement.md):
 - **Subject:** the head commit (`gitCommit` digest).
-- **Predicate type:** `https://github.com/BreaktroughF1/lineward/ai-provenance/v1`.
+- **Predicate type:** `https://github.com/Breaktroughf1/lineward/ai-provenance/v1`.
 - **Predicate:** the range, AI-assisted totals and agents, each rule's outcome with the named human approvers, the policy's path and SHA-256, the verdict, and the limitations statement.
 
 Sign it with Sigstore:
 
 ```bash
 cosign attest-blob --predicate <(jq .predicate lineward.intoto.json) \
-  --type https://github.com/BreaktroughF1/lineward/ai-provenance/v1 --yes --bundle lineward.sigstore.json lineward.intoto.json
+  --type https://github.com/Breaktroughf1/lineward/ai-provenance/v1 --yes --bundle lineward.sigstore.json lineward.intoto.json
 ```
 
 ## Repository statistics

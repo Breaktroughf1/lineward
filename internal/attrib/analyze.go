@@ -6,8 +6,8 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/BreaktroughF1/lineward/internal/agents"
-	"github.com/BreaktroughF1/lineward/internal/git"
+	"github.com/Breaktroughf1/lineward/internal/agents"
+	"github.com/Breaktroughf1/lineward/internal/git"
 )
 
 // CommitInfo is a classified commit.

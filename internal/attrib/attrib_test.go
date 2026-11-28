@@ -8,9 +8,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/BreaktroughF1/lineward/internal/agents"
-	"github.com/BreaktroughF1/lineward/internal/git"
-	"github.com/BreaktroughF1/lineward/internal/testrepo"
+	"github.com/Breaktroughf1/lineward/internal/agents"
+	"github.com/Breaktroughf1/lineward/internal/git"
+	"github.com/Breaktroughf1/lineward/internal/testrepo"
 )
 
 // Scenario builds the shared feature branch used across tests.

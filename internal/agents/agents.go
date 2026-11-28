@@ -10,7 +10,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/BreaktroughF1/lineward/internal/git"
+	"github.com/Breaktroughf1/lineward/internal/git"
 )
 
 // Signal is evidence that a commit was AI-assisted.

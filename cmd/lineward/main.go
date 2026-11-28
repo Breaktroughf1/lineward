@@ -4,7 +4,7 @@ package main
 import (
 	"os"
 
-	"github.com/BreaktroughF1/lineward/internal/cli"
+	"github.com/Breaktroughf1/lineward/internal/cli"
 )
 
 func main() {

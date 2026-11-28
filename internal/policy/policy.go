@@ -15,7 +15,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/BreaktroughF1/lineward/internal/attrib"
+	"github.com/Breaktroughf1/lineward/internal/attrib"
 )
 
 // Rule applies to the paths it matches (first matching rule wins).

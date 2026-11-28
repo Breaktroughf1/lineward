@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/BreaktroughF1/lineward/internal/testrepo"
+	"github.com/Breaktroughf1/lineward/internal/testrepo"
 )
 
 type res struct {
