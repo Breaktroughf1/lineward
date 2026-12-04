@@ -1,5 +1,5 @@
 {
-  "name": "lineward",
+  "name": "@breaktroughf1/lineward",
   "version": "0.0.0",
   "description": "Find the AI-assisted lines in a pull request, enforce path-scoped human review, and emit in-toto evidence (installs the signed lineward binary)",
   "keywords": [

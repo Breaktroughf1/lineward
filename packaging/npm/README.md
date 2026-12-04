@@ -3,9 +3,9 @@
 Runs [lineward](https://github.com/Breaktroughf1/lineward), which attributes the AI-assisted lines in a pull request and enforces path-scoped human review on them, then emits an in-toto attestation.
 
 ```sh
-npx lineward init
-npx lineward check --base origin/main
-npx lineward stats --since 2026-01-01
+npx @breaktroughf1/lineward init
+npx @breaktroughf1/lineward check --base origin/main
+npx @breaktroughf1/lineward stats --since 2026-01-01
 ```
 
 This package contains no binary and no install scripts. On first run it downloads the lineward release archive for your platform from GitHub, checks it against the SHA-256 baked into this package (copied from the release's Sigstore-verified `checksums.txt` when the package was built in CI, and published with npm provenance), extracts only the `lineward` binary into your user cache, and re-checks the binary's hash on every run. A mismatch stops it before anything runs.

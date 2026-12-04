@@ -43,7 +43,7 @@ Everything is labelled **AI-assisted**: this is process evidence of *disclosed* 
 | Channel | Command |
 |---|---|
 | Homebrew | `brew install breaktroughf1/tap/lineward` |
-| npm | `npx lineward check --base origin/main` |
+| npm | `npx @breaktroughf1/lineward check --base origin/main` |
 | PyPI | `uvx lineward check --base origin/main` or `pipx install lineward` |
 | Go | `go install github.com/Breaktroughf1/lineward/cmd/lineward@latest` |
 | Container | `docker run --rm -v "$PWD:/src:ro" ghcr.io/breaktroughf1/lineward version` |
