@@ -5,6 +5,9 @@
 ### Changed
 - The npm package is published as `@breaktroughf1/lineward` under the Breaktroughf1 npm organization (`npx @breaktroughf1/lineward`). The command it installs is still `lineward`; the PyPI, Homebrew, Go and container names are unchanged.
 
+### Security
+- Built with Go 1.27.5, which fixes standard-library vulnerabilities in net/http and encoding/json (including GO-2026-7038 and GO-2026-7049) that govulncheck reports as reachable from Go 1.27.4.
+
 ## v0.1.1 — 2026-12-04
 
 ### Changed
